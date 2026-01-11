@@ -1,8 +1,9 @@
     // website/services/index.js
 
 // Define the base URL for the API (website will only use public APIs)
-const BASE_URL = process.env.REACT_APP_API_BASE_URL || 'http://localhost:8087/v1';
+// const BASE_URL = process.env.REACT_APP_API_BASE_URL || 'http://localhost:8087/v1';
 // const BASE_URL = process.env.REACT_APP_API_BASE_URL || 'http://10.20.50.70:8087/v1';
+const BASE_URL = process.env.REACT_APP_API_BASE_URL || 'https://api.cut2cut.live/v1';
 
 
 
